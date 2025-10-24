@@ -1,0 +1,462 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Geist", sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: #fffdf9;
+}
+
+.main-container {
+  width: clamp(18rem, 80vw, 52.5rem);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 3.5rem;
+}
+
+.first-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+
+.logo {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+
+.nav-links {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+}
+
+.hero-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  margin-top: clamp(1rem, 3vw, 2rem);
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+  row-gap: clamp(1rem, 2vw, 2rem);
+}
+
+.hero-text {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 1rem;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 350;
+  color: #3c2d00;
+  line-height: 160%;
+  letter-spacing: -1%;
+}
+
+.buttons {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  gap: 1.5rem;
+}
+
+.contact-button {
+  width: clamp(8rem, 40vw, 11.25rem);
+  height: clamp(3rem, 8vw, 4.063rem);
+  padding: clamp(0.75rem, 1vw, 1.125rem);
+  background-color: #c78500;
+  color: #ffffff;
+  font-size: 1.5rem;
+  line-height: 120%;
+  font-weight: 300;
+  border: solid 0.063rem #1d1300; /* 1px */
+  border-radius: 2rem;
+  text-align: center;
+  cursor: pointer;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: space-between;
+  column-gap: 0.5rem;
+}
+
+.resume-button {
+  width: clamp(8rem, 40vw, 11.25rem);
+  height: clamp(3rem, 8vw, 4.063rem);
+  padding: clamp(0.75rem, 1vw, 1.125rem);
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 120%;
+  border: solid 0.063rem #1d1300; /* 1px */
+  border-radius: 2rem;
+  text-align: center;
+  cursor: pointer;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: space-between;
+  column-gap: 0.5rem;
+}
+
+.second-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.past-work {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.past-work h4 {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #000000;
+  line-height: 120%;
+}
+
+.work-cards {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  column-gap: 2rem;
+}
+
+.secondwork-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.frames {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  column-gap: clamp(0.75rem, 2vw, 1.688rem);
+}
+
+.third-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: clamp(1rem, 3vw, 2rem);
+}
+
+.get-box {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: clamp(1rem, 2vw, 2rem);
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+}
+
+.get-box p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: #000000;
+  line-height: 120%;
+}
+
+.get-box h3 {
+  font-size: 2rem;
+  font-weight: 350;
+  color: #000000;
+  line-height: 160%;
+  letter-spacing: -1%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.ndbuttons {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+.hero-text h1 {
+  font-size: clamp(1.75rem, 1vw + 1.5rem, 2.5rem);
+  font-weight: 350;
+  color: #3c2d00;
+  line-height: 160%;
+  letter-spacing: -1%;
+}
+
+.nav-links a {
+  font-size: clamp(0.875rem, 0.5vw + 0.75rem, 1rem);
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+}
+
+.contact-button,
+.resume-button {
+  font-size: clamp(1rem, 0.6vw + 0.9rem, 1.5rem);
+  line-height: 120%;
+  font-weight: 300;
+}
+
+.past-work h4 {
+  font-size: clamp(1rem, 0.5vw + 0.8rem, 1.3rem);
+  font-weight: 400;
+  color: #000000;
+  line-height: 120%;
+}
+
+.get-box p {
+  font-size: clamp(1rem, 0.5vw + 0.9rem, 1.25rem);
+  font-weight: 300;
+  color: #000000;
+  line-height: 120%;
+}
+
+.get-box h3 {
+  font-size: clamp(1.5rem, 0.8vw + 1.25rem, 2rem);
+  font-weight: 350;
+  color: #000000;
+  line-height: 160%;
+  letter-spacing: -1%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* ================================
+   MEDIA QUERIES
+================================ */
+
+/* === 1. Small screens (up to 375px) === */
+@media (max-width: 390px) {
+  .container {
+    padding: 1.25rem;
+  }
+
+  .main-container {
+    padding: 1.5rem;
+  }
+
+  .nav-links {
+    width: 21.438rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(0.875rem, 2.5vw + 0.8rem, 1rem);
+    text-align: center;
+  }
+  .nav-bar {
+    width: 21.438rem;
+  }
+  .second-section {
+    width: 21.438rem;
+  }
+
+  .buttons {
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .contact-button,
+  .resume-button {
+    width: 100%;
+  }
+
+  .secondwork-card {
+    flex-direction: column;
+    align-items: start;
+    row-gap: 1.25rem;
+  }
+
+  .frames {
+    flex-wrap: wrap;
+    row-gap: 1rem;
+    display: flex;
+    width: 21.438rem;
+    height: auto;
+  }
+  .frames img {
+    width: 21.438rem;
+  }
+
+  .get-box h3 {
+    font-size: clamp(1.25rem, 4vw + 1rem, 1.75rem);
+  }
+}
+
+/* === 2. Medium screens (Tablets: up to 744px) === */
+@media (max-width: 820px) {
+  .main-container {
+    padding: 2rem;
+  }
+
+  .nav-links {
+    column-gap: 1rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(1.3rem, 1.7vw + 0.8rem, 1.7rem);
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+    text-align: center;
+  }
+
+  .buttons {
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+  }
+  .frames img {
+    width: 33.438rem;
+  }
+
+  .contact-button,
+  .resume-button {
+    width: clamp(7rem, 33vw, 9rem);
+    height: clamp(3rem, 7vw, 4em);
+  }
+
+  .secondwork-card {
+    flex-direction: column;
+    align-items: center;
+    column-gap: 1rem;
+  }
+
+  .frames {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1rem;
+    display: flex;
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .get-box {
+    row-gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .get-box h3 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.8rem);
+  }
+}
+
+/* === 3. Large screens (Desktops: from 1280px and up) === */
+@media (min-width: 1280px) {
+  .main-container {
+    max-width: 70rem; /* 1120px */
+    padding: 4rem;
+  }
+
+  .nav-links a {
+    font-size: 1.1rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(2rem, 1vw + 1.75rem, 3rem);
+  }
+
+  .buttons {
+    gap: 2rem;
+  }
+
+  .contact-button,
+  .resume-button {
+    font-size: 1.6rem;
+    padding: 1.25rem;
+  }
+
+  .frames {
+    column-gap: 2rem;
+  }
+
+  .get-box h3 {
+    font-size: clamp(2rem, 0.8vw + 1.75rem, 2.5rem);
+  }
+  .main-container {
+    width: clamp(12rem, 60vw, 43.75rem);
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 3.5rem;
+  }
+}
